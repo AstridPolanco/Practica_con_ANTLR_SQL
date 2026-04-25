@@ -1,0 +1,1 @@
+SELECT nombre as cliente, monto as deuda FROM facturas as F INNER JOIN clientes as C ON F.id_cliente = C.id_cliente WHERE F.estado = 1 AND C.zona = 10
